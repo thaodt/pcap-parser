@@ -1,0 +1,19 @@
+[package]
+name = "pcap-parser"
+version = "0.1.0"
+edition = "2021"
+authors = ["Amidamaru <thaodt@users.noreply.github.com>"]
+
+[[example]]
+name = "ipc_patterns"
+path = "examples/ipc_patterns.rs"
+
+[dependencies]
+libc = "0.2"
+bytes = "1.10"
+tokio = { version = "1.47", features = ["full"] }
+tokio-util = { version = "0.7", features = ["codec"] }
+futures = "0.3"
+memmap2 = "0.9"
+bytemuck = { version = "1.23", features = ["derive"] }
+tempfile = "3.23"
